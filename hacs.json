@@ -1,5 +1,6 @@
 {
   "name": "Custom Home Assistant Icons",
+  "content_in_root": true,
   "render_readme": true,
   "filename": "ha-custom-icons.js"
 }

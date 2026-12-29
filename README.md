@@ -15,9 +15,7 @@ Fills the major gaps in standard Material Design Icons (`mdi:*`) for modern Euro
 
 ## 📸 Screenshots
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/adromir/ha-custom-icons/main/Screenshots/custom-icons-gallery.png" alt="Custom Icons Interactive Gallery Card" width="800">
-</p>
+![Custom Icons Interactive Gallery Card](Screenshots/custom-icons-gallery.png)
 <p align="center">
   <em>Built-in interactive Lovelace gallery card (<code>&lt;ha-custom-icons-gallery&gt;</code>): real-time search, category filtering, variant switching (Solid, Outline, Black, White), and one-click copy to clipboard.</em>
 </p>
